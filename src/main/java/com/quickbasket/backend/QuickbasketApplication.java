@@ -9,5 +9,6 @@ public class QuickbasketApplication {
 	public static void main(String[] args) {
 		SpringApplication.run(QuickbasketApplication.class, args);
 	}
+	
 
 }
